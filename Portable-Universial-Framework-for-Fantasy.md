@@ -1,1 +1,3 @@
 Welcome to the PUFF_TRPG wiki!
+
+正在建立世界……
